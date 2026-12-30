@@ -1,0 +1,7 @@
+.venv/
+*.bak
+*.tmp
+~$*
+.vs/
+.DS_Store
+Thumbs.db
